@@ -1,0 +1,418 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    margin: 0;
+    color: #fff;
+    background-color: #121212; /* 스크롤 시 배경색 */
+}
+
+#hero {
+    background: url('https://images.unsplash.com/photo-1612286395337-a5b4ab51582c?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 10;
+    background: transparent;
+    transition: background-color 0.3s;
+}
+
+.navbar.scrolled {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.navbar .logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    text-decoration: none;
+    color: #fff;
+}
+
+.navbar .nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 1em;
+    transition: color 0.3s;
+}
+
+.navbar .nav-links a:hover {
+    color: #00bcd4;
+}
+
+.container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    position: relative;
+    z-index: 2;
+}
+
+header h1 {
+    font-size: 4em;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+header p {
+    font-size: 1.5em;
+    max-width: 600px;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.start-button {
+    display: inline-block;
+    padding: 15px 35px;
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #fff;
+    background: linear-gradient(45deg, #00bcd4, #0097a7);
+    border: none;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.start-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Destinations Section */
+.destinations-section {
+    padding: 80px 40px;
+    background-color: #1a1a1a;
+    text-align: center;
+}
+
+.destinations-section h2 {
+    font-size: 2.8em;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 50px;
+    display: inline-block;
+    position: relative;
+}
+
+.destinations-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%;
+    height: 4px;
+    background: linear-gradient(45deg, #00bcd4, #0097a7);
+}
+
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.card {
+    background-color: #2a2a2a;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 1.5em;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #00bcd4;
+}
+
+.card-content p {
+    font-size: 1em;
+    line-height: 1.6;
+    margin-bottom: 0;
+    color: #ccc;
+}
+
+/* --- Question Page Styles --- */
+body.question-page {
+    background: url('https://images.unsplash.com/photo-1612286395337-a5b4ab51582c?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+    height: auto;
+    min-height: 100vh;
+    position: relative;
+}
+
+body.question-page::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: -1; /* 콘텐츠 뒤로 보내기 */
+}
+
+
+.question-block {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box;
+}
+
+.question-block h2 {
+    font-size: 2em;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.question-block p {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+#style-form .options {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+#style-form label {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 12px 22px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    display: inline-flex;
+    align-items: center;
+}
+
+#style-form input[type="checkbox"],
+#style-form input[type="radio"] {
+    display: none;
+}
+
+#style-form input[type="checkbox"]:checked + span,
+#style-form input[type="radio"]:checked + span {
+    color: #00bcd4;
+    font-weight: 500;
+}
+
+#style-form label:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.custom-duration-label {
+    gap: 10px;
+}
+
+#custom-duration-input {
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    color: #fff;
+    padding: 5px 10px;
+    width: 100px;
+}
+
+.submit-button {
+     display: inline-block;
+    padding: 15px 35px;
+    font-size: 1.2em;
+    font-weight: 500;
+    color: #fff;
+    background: linear-gradient(45deg, #00bcd4, #0097a7);
+    border: none;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.submit-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Info Link Section --- */
+.info-link-section {
+    padding: 60px 40px;
+    background-color: #1a1a1a;
+    text-align: center;
+}
+
+.info-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    border: 1px solid #333;
+    border-radius: 10px;
+}
+
+.info-content h2 {
+    font-size: 2em;
+    margin-top: 0;
+    color: #00bcd4;
+}
+
+.info-content p {
+    font-size: 1.1em;
+    color: #ccc;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.info-button {
+    display: inline-block;
+    padding: 12px 28px;
+    font-size: 1.1em;
+    font-weight: 500;
+    color: #fff;
+    background-color: #333;
+    border: 1px solid #555;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.info-button:hover {
+    background-color: #00bcd4;
+    border-color: #00bcd4;
+    color: #121212;
+    transform: translateY(-2px);
+}
+
+/* --- Boards Overview Section --- */
+.boards-overview-section {
+    padding: 80px 40px;
+    background-color: #1a1a1a;
+    text-align: center;
+}
+
+.boards-overview-section h2 {
+    font-size: 2.8em;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 50px;
+    display: inline-block;
+    position: relative;
+}
+
+.boards-overview-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%;
+    height: 4px;
+    background: linear-gradient(45deg, #00bcd4, #0097a7);
+}
+
+.board-links-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    flex-wrap: wrap; /* 반응형을 위해 추가 */
+}
+
+.board-link-card {
+    flex: 1;
+    min-width: 300px; /* 최소 너비 설정 */
+    max-width: 450px; /* 최대 너비 설정 */
+    background-color: #2a2a2a;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    text-decoration: none;
+    color: #fff;
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: left;
+}
+
+.board-link-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5);
+}
+
+.board-link-card h3 {
+    font-size: 1.8em;
+    color: #00bcd4;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.board-link-card p {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #ccc;
+    margin-bottom: 0;
+}

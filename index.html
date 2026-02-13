@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나만의 경남 여행</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hero">
+        <div class="overlay"></div>
+        <nav class="navbar">
+            <a href="index.html" class="logo">여행의 발견</a>
+            <div class="nav-links">
+                <a href="#hero">소개</a>
+                <a href="#destinations">여행지</a>
+                <a href="#info-link">관광정보</a>
+                <a href="#boards-overview">게시판</a>
+            </div>
+        </nav>
+        <div class="container">
+            <header>
+                <h1>AI와 함께 떠나는 경남 여행</h1>
+                <p>당신의 스타일에 꼭 맞는 여행을 지금 바로 찾아보세요.</p>
+            </header>
+            <main>
+                <a href="question.html" class="start-button">내 여행 스타일 찾기</a>
+            </main>
+        </div>
+    </div>
+
+    <section id="destinations" class="destinations-section">
+        <h2>경남의 보석 같은 여행지</h2>
+        <div class="card-container">
+            <a href="tongyeong.html" class="card-link">
+                <div class="card">
+                    <img src="images/통영 동피랑 벽화마을.jfif" alt="통영 동피랑 벽화마을">
+                    <div class="card-content">
+                        <h3>통영</h3>
+                        <p>동피랑, 디피랑, 케이블카 등 예술과 자연이 어우러진 도시</p>
+                    </div>
+                </div>
+            </a>
+            <a href="geoje.html" class="card-link">
+                <div class="card">
+                    <img src="images/거제 식물원 메인.jfif" alt="거제 식물원">
+                    <div class="card-content">
+                        <h3>거제</h3>
+                        <p>거제식물원, 바람의 언덕 등 아름다운 해안 경관</p>
+                    </div>
+                </div>
+            </a>
+            <a href="sacheon.html" class="card-link">
+                <div class="card">
+                    <img src="images/사천케이블카 메인.jfif" alt="사천 케이블카">
+                    <div class="card-content">
+                        <h3>사천</h3>
+                        <p>바다 위를 나는 케이블카와 신비로운 아쿠아리움</p>
+                    </div>
+                </div>
+            </a>
+            <a href="namhae.html" class="card-link">
+                <div class="card">
+                    <img src="images/남해 독일마을.jfif" alt="남해 독일마을">
+                    <div class="card-content">
+                        <h3>남해</h3>
+                        <p>이국적인 독일마을과 다랭이논의 아름다운 풍경</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="info-link" class="info-link-section">
+        <div class="info-content">
+            <h2>경남 관광 길잡이 (공식 관광 포털)</h2>
+            <p>경상남도에서 운영하는 공식 관광 정보 사이트입니다.<br>축제, 숙박, 맛집, 교통, 여행 코스 등 더욱 상세한 정보를 확인할 수 있습니다.</p>
+            <a href="https://tour.gyeongnam.go.kr/index.gyeong" target="_blank" class="info-button">🔗 경남관광 길잡이 바로가기</a>
+        </div>
+    </section>
+
+    <section id="boards-overview" class="boards-overview-section">
+        <h2>다양한 이야기를 나눠보세요!</h2>
+        <div class="board-links-container">
+            <a href="promotion_board.html" class="board-link-card">
+                <h3>소상공인 홍보 게시판</h3>
+                <p>경남의 숨겨진 맛집, 숙소, 체험 등 소상공인 정보를 공유하고 홍보하세요.</p>
+            </a>
+            <a href="review_board.html" class="board-link-card">
+                <h3>여행 후기 게시판</h3>
+                <p>나만의 특별한 경남 여행 경험과 꿀팁을 다른 여행자들과 공유해보세요!</p>
+            </a>
+        </div>
+    </section>
+
+    <script>
+        // Navbar scroll effect
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>

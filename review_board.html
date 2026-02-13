@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>여행 후기 게시판</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="board_page.css">
+</head>
+<body class="board-page">
+    <nav class="navbar">
+        <a href="index.html" class="logo">여행의 발견</a>
+        <div class="nav-links">
+            <a href="index.html#hero">소개</a>
+            <a href="index.html#destinations">여행지</a>
+            <a href="index.html#info-link">관광정보</a>
+            <a href="index.html#boards-overview">게시판</a>
+        </div>
+    </nav>
+
+    <div class="board-page-container">
+        <header class="board-page-header">
+            <h1>여행 후기 게시판</h1>
+            <p>나만의 특별한 경남 여행 경험과 꿀팁을 다른 여행자들과 공유해보세요!</p>
+        </header>
+
+        <main class="board-main-content">
+            <form id="post-form">
+                <div class="form-group">
+                    <input type="text" id="post-author" placeholder="작성자" required>
+                    <input type="password" id="post-password" placeholder="비밀번호" required>
+                </div>
+                <textarea id="post-content" placeholder="여행 후기를 남겨주세요..." required></textarea>
+                <div class="form-group">
+                    <input type="file" id="post-image" accept="image/*">
+                </div>
+                <button type="submit" class="post-button">글쓰기</button>
+            </form>
+            <div id="post-list">
+                <!-- 게시글이 여기에 추가됩니다. -->
+            </div>
+        </main>
+    </div>
+    <script src="review_board.js"></script>
+</body>
+</html>

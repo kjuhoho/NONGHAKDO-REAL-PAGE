@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>여행 스타일 분석</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="question-page">
+    <nav class="navbar">
+        <a href="index.html" class="logo">여행의 발견</a>
+        <div class="nav-links">
+            <a href="index.html#hero">소개</a>
+            <a href="index.html#destinations">여행지</a>
+            <a href="index.html#boards-overview">게시판</a>
+        </div>
+    </nav>
+    <div class="container">
+        <main>
+            <form id="style-form">
+                <div class="question-block">
+                    <h2>당신의 여행 목적은?</h2>
+                    <p>이번 여행은 누구와 함께 하시나요?</p>
+                    <div class="options purpose-options">
+                        <label><input type="radio" name="purpose" value="가족여행"> <span>가족여행</span></label>
+                        <label><input type="radio" name="purpose" value="연인과 여행"> <span>연인과 여행</span></label>
+                        <label><input type="radio" name="purpose" value="친구와 여행"> <span>친구와 여행</span></label>
+                        <label><input type="radio" name="purpose" value="혼자 여행"> <span>혼자 여행</span></label>
+                        <label><input type="radio" name="purpose" value="부모님과 효도 여행"> <span>부모님과 효도 여행</span></label>
+                        <label><input type="radio" name="purpose" value="단체/워크숍 여행"> <span>단체/워크숍 여행</span></label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <h2>여행 기간은 어떻게 되시나요?</h2>
+                    <p>원하는 기간을 선택하거나 직접 입력해주세요.</p>
+                    <div class="options duration-options">
+                        <label><input type="radio" name="duration" value="당일치기"> <span>당일치기</span></label>
+                        <label><input type="radio" name="duration" value="1박 2일"> <span>1박 2일</span></label>
+                        <label><input type="radio" name="duration" value="2박 3일"> <span>2박 3일</span></label>
+                        <label><input type="radio" name="duration" value="3박 4일"> <span>3박 4일</span></label>
+                        <label class="custom-duration-label">
+                            <input type="radio" name="duration" value="custom">
+                            <span>직접 입력:</span>
+                            <input type="text" id="custom-duration-input" placeholder="예: 4박 5일">
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <h2>어떤 여행을 원하세요?</h2>
+                    <p>가장 중요하게 생각하는 것을 모두 선택해주세요.</p>
+                    <div class="options style-options">
+                        <label><input type="checkbox" name="style" value="힐링"> <span>힐링</span></label>
+                        <label><input type="checkbox" name="style" value="감성"> <span>감성</span></label>
+                        <label><input type="checkbox" name="style" value="맛집"> <span>맛집</span></label>
+                        <label><input type="checkbox" name="style" value="체험"> <span>체험</span></label>
+                        <label><input type="checkbox" name="style" value="액티비티"> <span>액티비티</span></label>
+                        <label><input type="checkbox" name="style" value="문화탐방"> <span>문화탐방</span></label>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-button">AI 추천 받기</button>
+            </form>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

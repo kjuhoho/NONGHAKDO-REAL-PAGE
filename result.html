@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 여행 추천</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chat.css">
+    <link rel="stylesheet" href="board_page.css"> <!-- 게시판 페이지 스타일 재활용 -->
+</head>
+<body class="board-page"> <!-- 배경 등 공통 스타일 적용 -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">여행의 발견</a>
+        <div class="nav-links">
+            <a href="index.html#hero">소개</a>
+            <a href="index.html#destinations">여행지</a>
+            <a href="index.html#boards-overview">게시판</a>
+        </div>
+    </nav>
+
+    <div class="board-page-container">
+        <header class="board-page-header">
+            <h1>AI의 맞춤 여행 추천</h1>
+            <p>선택하신 내용을 바탕으로 AI가 추천하는 여행 코스입니다.</p>
+        </header>
+
+        <main class="board-main-content">
+            <div id="recommendation-container" class="post"> <!-- 게시글 스타일 재활용 -->
+                <div id="recommendation">
+                    <p class="loading-text">AI가 당신의 스타일에 맞는 여행지를 추천하고 있습니다...</p>
+                </div>
+            </div>
+
+            <div id="chat-section">
+                <h2 class="chat-title">궁금한 점을 AI에게 물어보세요</h2>
+                <div id="chat-container">
+                    <div id="chat-box"></div>
+                    <div class="chat-input-area">
+                        <input type="text" id="chat-input" placeholder="추가 질문 기능은 현재 준비 중입니다.">
+                        <button id="chat-submit">전송</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="result.js"></script>
+</body>
+</html>
